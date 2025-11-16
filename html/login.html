@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Login Form</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="loginBody">
+    
+    <div class="auth-container">
+        
+        
+        <form id="loginForm" class="auth-form">
+            <h2>Login</h2>
+            <input type="text" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button type="submit">Login</button>
+            <p>Don’t have an account? <span class="switch" onclick="showRegister()">Register</span></p>
+            <p id="loginError" class="error-msg"></p>
+        </form>
+
+        
+        <form id="registerForm" class="auth-form hidden">
+            <h2>Register</h2>
+            <input type="text" id="regName" placeholder="Full Name">
+            <input type="text" id="regEmail" placeholder="Email">
+            <input type="password" id="regPassword" placeholder="Password">
+            <input type="password" id="regConfirm" placeholder="Confirm Password">
+            <button type="submit">Register</button>
+            <p>Already have an account? <span class="switch" onclick="showLogin()">Login</span></p>
+            <p id="registerError" class="error-msg"></p>
+        </form>
+
+    </div>
+
+        
+    <script src="../js/script.js"></script>
+</body>
+</html>
